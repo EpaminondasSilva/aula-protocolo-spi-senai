@@ -21,8 +21,8 @@ Material didático interativo completo sobre o **Protocolo SPI (Serial Periphera
 8. **Montagem Real na Bancada** (foto realista fiel à topologia)
 9. **Apresentação Interativa dos Componentes** (Foto Grande → clique reduz suavemente para ícone no canto + marca d'água no fundo com detalhes técnicos e fala sugerida do professor)
 10. **Bancada — Slide A:** Tabela completa de ligações, cores de jumpers, níveis 3,3 V / 5 V e cuidados de segurança
-11. **Bancada — Slide B:** Diagrama SVG grande de conexão + painel do osciloscópio 4 canais com Trigger em CS
-12. **Passo a Passo Prático (6 slides — Passos 1 a 6):** Inspeção de alimentação, cabeamento do barramento, endereçamento CS1/CS2, pontas de prova e Trigger, captura e leitura bit a bit, validação de clock e integridade de sinal
+11. **Bancada — Slide B:** Diagrama SVG grande de conexão + painel do **Tektronix DPO1052 (2 canais, 50 MHz, 12-bit, SPI Decode via Timeout)**
+12. **Passo a Passo Prático (6 slides — Passos 1 a 6):** Inspeção de alimentação, cabeamento do barramento, endereçamento CS1/CS2, pontas de prova e Decode SPI no DPO1052 (em 3 etapas), captura e leitura bit a bit, validação de clock e integridade de sinal
 13. **Simulador Interativo SPI ao Vivo (SVG/JS):** Envio Full-Duplex byte a byte, seleção de Modo SPI (0–3), cenários normais e de falha (MOSI/MISO invertidos, CPOL/CPHA incompatível, CS flutuante, colisão de barramento)
 14. **Diagnóstico Rápido de Falhas + Código de Teste (C/Arduino) + Checklist Interativo de Bancada**
 15. **Quiz Interativo (8 questões)** com feedback imediato e impressão limpa em PDF (sem gabarito)
